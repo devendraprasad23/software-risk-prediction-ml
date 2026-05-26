@@ -1,31 +1,64 @@
-# software-risk-prediction-ml
-Final Year Project – Software Risk Prediction using Machine Learning
-# Software Risk Prediction System
+# 🛡️ Software Risk Prediction System
 
-A machine learning model that predicts whether software design phase 
-risk factors will cause project problems.
+![Python](https://img.shields.io/badge/Python-3.10-blue?style=flat&logo=python)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-orange?style=flat&logo=scikit-learn)
+![Status](https://img.shields.io/badge/Status-Complete-brightgreen?style=flat)
+![Accuracy](https://img.shields.io/badge/Accuracy-92.07%25-success?style=flat)
 
-## Tech Stack
-- Python, Scikit-learn, Pandas, NumPy
-- Random Forest Classifier with GridSearchCV
-- SMOTE for class imbalance handling
+> Final Year Project — Predicting software design phase risks using Machine Learning
 
-## Dataset
-100 survey responses from software professionals covering:
-- Requirements Document risks (RD1–RD8)
-- Architectural Design risks (AD1–AD8)
-- Programming Language risks (PL1–PL8)
-- Physical Model risks (PM1–PM7)
-- Verifying Design risks (VD1–VD7)
-- Specifying Design risks (SD1–SD9)
-- Documenting Design risks (DD1–DD8)
+---
 
-## Model Performance
-- Optimized Accuracy: 92.07%
-- Handles class imbalance via SMOTE
-- Hyperparameter tuning via GridSearchCV
+## 📌 Overview
 
-## How to Run
-1. Install dependencies: `pip install -r requirements.txt`
-2. Run: `python software_risk_prediction.py`
-3. Enter the prompted inputs to get a prediction
+A machine learning system that analyzes survey responses from software professionals and predicts whether **risk factors in the software design phase** will cause project problems.
+
+Built using a **Random Forest Classifier** with hyperparameter tuning and class imbalance handling.
+
+---
+
+## ⚙️ Tech Stack
+
+| Tool | Purpose |
+|------|---------|
+| Python | Core language |
+| Pandas / NumPy | Data preprocessing |
+| Scikit-learn | ML model (Random Forest + GridSearchCV) |
+| imbalanced-learn | SMOTE for class imbalance |
+| Matplotlib | Accuracy visualization |
+| Joblib | Model saving/loading |
+
+---
+
+## 📊 Dataset
+
+- **100 survey responses** from software professionals
+- **64 features** covering 7 risk categories:
+
+| Category | Features |
+|----------|----------|
+| Requirements Document | RD1 – RD8 |
+| Architectural Design | AD1 – AD8 |
+| Programming Language | PL1 – PL8 |
+| Physical Model | PM1 – PM7 |
+| Verifying Design | VD1 – VD7 |
+| Specifying Design | SD1 – SD9 |
+| Documenting Design | DD1 – DD8 |
+
+---
+
+## 🤖 Model Performance
+
+| Metric | Value |
+|--------|-------|
+| Optimized Accuracy | **92.07%** |
+| Class Imbalance Handling | SMOTE |
+| Hyperparameter Tuning | GridSearchCV (cv=5) |
+| Train/Test Split | 70% / 30% |
+
+---
+
+## 🚀 How to Run
+
+**1. Clone the repository**
+```bash
